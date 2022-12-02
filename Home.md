@@ -1,3 +1,7 @@
+**2022 update!**
+
+Works now with Windows 11 and Docker PostgreSQL (docker-compose included). Or at least the app launches and seems to work properly. Can't be bothered to figure out if there is a way to make the frontend tests work again.
+
 **Developed using:**
 
 **Windows Subsystem for Linux (WSL)**
